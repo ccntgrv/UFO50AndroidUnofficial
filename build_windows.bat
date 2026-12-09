@@ -183,11 +183,11 @@ REM if errorlevel 1 goto FAIL
 REM move /y ".\assets\game.droid.patched" ".\assets\game.droid" >nul
 REM if errorlevel 1 goto FAIL
 
-echo Setting FPS to 30...
-"%UTMT_CLI%" load ".\assets\game.droid" -s ".\scripts\SetFps30.csx" -o ".\assets\game.droid.patched"
-if errorlevel 1 goto FAIL
-move /y ".\assets\game.droid.patched" ".\assets\game.droid" >nul
-if errorlevel 1 goto FAIL
+REM echo Setting FPS to 30...
+REM "%UTMT_CLI%" load ".\assets\game.droid" -s ".\scripts\SetFps30.csx" -o ".\assets\game.droid.patched"
+REM if errorlevel 1 goto FAIL
+REM move /y ".\assets\game.droid.patched" ".\assets\game.droid" >nul
+REM if errorlevel 1 goto FAIL
 
 copy "%WRAPPER_APK%" ".\UFO50Wrapper.apk" >nul
 if errorlevel 1 goto FAIL
