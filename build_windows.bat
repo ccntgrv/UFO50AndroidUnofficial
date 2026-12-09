@@ -177,6 +177,13 @@ if errorlevel 1 goto FAIL
 move /y ".\assets\game.droid.patched" ".\assets\game.droid" >nul
 if errorlevel 1 goto FAIL
 
+echo Capping resolution to 720p...
+"%UTMT_CLI%" load ".\assets\game.droid" -s ".\scripts\CapResolution.csx" -o ".\assets\game.droid.patched"
+if errorlevel 1 goto FAIL
+move /y ".\assets\game.droid.patched" ".\assets\game.droid" >nul
+if errorlevel 1 goto FAIL
+
+
 REM echo Applying frame skip...
 REM "%UTMT_CLI%" load ".\assets\game.droid" -s ".\scripts\frameskip.csx" -o ".\assets\game.droid.patched"
 REM if errorlevel 1 goto FAIL
